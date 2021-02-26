@@ -7,4 +7,8 @@ You can choose other timezone if you install pytz from pip. If you want to chang
 
 
 **2020/12/27**
-* Change the display of the schedule when crossing dates.
+* Change the display of the schedule when crossing dates.  
+
+**2021/2/26**
+* Add "--title" option to show titles of streams  
+This option is experimental. If the title cannot be displayed properly in Unicode, *Error* will be displayed.
